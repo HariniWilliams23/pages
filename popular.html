@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Popular Wedding Invitation Cards</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#ffffff;
+    padding:30px;
+}
+
+h1{
+    text-align:center;
+    color:#c06c84;
+    margin-bottom:6px;
+}
+
+.subtitle{
+    text-align:center;
+    color:#777;
+    margin-bottom:35px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:#fff;
+    border-radius:14px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.1);
+    overflow:hidden;
+}
+
+.card img{
+    width:100%;
+    height:330px;
+    object-fit:cover;
+    display:block;
+}
+
+.info{
+    padding:14px;
+    text-align:center;
+}
+
+.info h3{
+    font-size:15px;
+    color:#333;
+}
+
+.info span{
+    font-size:12px;
+    color:#c06c84;
+}
+
+.explore{
+    text-align:center;
+    margin-top:35px;
+}
+
+button{
+    background:#c06c84;
+    color:#fff;
+    border:none;
+    padding:12px 26px;
+    border-radius:25px;
+    cursor:pointer;
+}
+
+.more{
+    display:none;
+    margin-top:30px;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Most Popular</h1>
+<p class="subtitle">Traditional • Floral • Royal • Modern</p>
+
+<div class="cards">
+
+<div class="card">
+<img src="img1.jpg">
+<div class="info">
+<h3>Floral Wedding Card</h3>
+<span>Classic</span>
+</div>
+</div>
+
+<div class="card">
+<img src="img2.jpg">
+<div class="info">
+<h3>Royal Indian Card</h3>
+<span>Traditional</span>
+</div>
+</div>
+
+<div class="card">
+<img src="img3.jpg">
+<div class="info">
+<h3>Pink Elegant Invite</h3>
+<span>Modern</span>
+</div>
+</div>
+
+<div class="card">
+<img src="img4.jpg">
+<div class="info">
+<h3>Minimal Wedding Card</h3>
+<span>Premium</span>
+</div>
+</div>
+
+<div class="card">
+<img src="img5.jpg">
+<div class="info">
+<h3>Save The Date</h3>
+<span>Modern</span>
+</div>
+</div>
+
+
+
+<div class="card">
+<img src="img6.jpg">
+<div class="info">
+<h3>Temple Style</h3>
+<span>Traditional</span>
+</div>
+</div>
+
+
+
+
+
+</div>
+
+<div class="explore">
+<button onclick="showMore()">Explore More Designs</button>
+</div>
+
+<div class="cards more" id="more">
+
+<div class="card">
+<img src="img7.jpg">
+<div class="info">
+<h3>Luxury Gold Card</h3>
+<span>Royal</span>
+</div>
+</div>
+
+<div class="card">
+<img src="img8.jpg">
+<div class="info">
+<h3>Designer Floral Card</h3>
+<span>Premium</span>
+</div>
+</div>
+
+</div>
+
+<script>
+function showMore(){
+    document.getElementById("more").style.display="grid";
+}
+</script>
+
+</body>
+</html>
